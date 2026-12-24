@@ -36,3 +36,5 @@ Thumbs.db
 .logs/
 .claude/reviews/
 .claude/agent-memory/
+.claude/settings.local.json
+.claude/worktrees/
